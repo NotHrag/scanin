@@ -1,0 +1,57 @@
+/* Import fonts */
+
+@font-face {
+    font-family: "General Sans";
+    src: url("./assets/fonts/GeneralSans-Regular.otf");
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: "General Sans";
+    src: url("./assets/fonts/GeneralSans-Medium.otf");
+    font-weight: 500;
+}
+
+@font-face {
+    font-family: "General Sans";
+    src: url("./assets/fonts/GeneralSans-Semibold.otf");
+    font-weight: 600;
+}
+
+@font-face {
+    font-family: "General Sans";
+    src: url("./assets/fonts/GeneralSans-Bold.otf");
+    font-weight: 700;
+}
+
+
+/* Brand colors */
+
+:root {
+    --primary: #0D241F;
+    --accent: #D7F23A;
+    --background: #E6E2DA;
+    --off-white: #FBF8F1;
+}
+
+
+/* Reset default spacing */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* Global website styling */
+
+body {
+    background-color: var(--background);
+    color: var(--primary);
+    font-family: "General Sans", sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}

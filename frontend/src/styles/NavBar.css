@@ -1,0 +1,115 @@
+/* Main navbar container */
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background-color: var(--off-white);
+    margin: 20px;
+    padding: 20px 32px;
+    border-radius: 20px;
+
+    position: sticky; /* navbar stays at top */
+    top: 0px;
+    z-index: 1000;
+
+    background-color: rgba(251, 248, 241, 0.85);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+}
+
+
+
+/* Logo */
+
+.navbar-logo {
+    width: 145px;
+    display: block;
+}
+
+
+/* Navigation links */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--primary);
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    opacity: 0.6;
+}
+
+
+/* Authentication buttons */
+
+.nav-buttons {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.nav-buttons a {
+    text-decoration: none;
+    color: var(--primary);
+    font-size: 16px;
+    font-weight: 500;
+}
+
+
+/* Get started button */
+
+.get-started {
+    background-color: var(--accent);
+    padding: 14px 24px;
+    border-radius: 50px;
+}
+
+.get-started:hover {
+    background-color: #C5DF2D;
+}
+
+/* Mobile and tablet responsiveness */
+
+@media (max-width: 1000px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .nav-links {
+        width: 100%;
+        order: 3;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .navbar-logo {
+        width: 115px;
+    }
+
+    .nav-buttons {
+        gap: 12px;
+    }
+
+    .nav-buttons a {
+        font-size: 14px;
+    }
+
+    .get-started {
+        padding: 10px 16px;
+    }
+
+}
