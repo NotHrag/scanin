@@ -1,0 +1,241 @@
+
+/* #region Login Section */
+
+.login-container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+
+/* #endregion */
+
+
+/* #region Left Side - Branding */
+
+.login-brand {
+    flex: 1;
+    background-color: var(--primary);
+    color: var(--off-white);
+    border-radius: 24px;
+    padding: 50px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+
+/* Logo */
+
+.login-logo {
+    width: 145px;
+}
+
+
+/* Heading */
+
+.login-header h1 {
+    font-size: 76px;
+    font-weight: 500;
+    line-height: 1.05;
+    letter-spacing: -3px;
+}
+
+.login-header p {
+    font-size: 20px;
+    line-height: 1.6;
+    color: #BCC9C2;
+    margin-top: 24px;
+    max-width: 400px;
+}
+
+
+/* Bottom slogan */
+
+.login-slogan {
+    font-size: 16px;
+    color: #BCC9C2;
+}
+
+/* #endregion */
+
+
+/* #region Right Side - Login Form */
+
+.login-content {
+    flex: 1;
+    background-color: var(--off-white);
+    border-radius: 24px;
+    padding: 60px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
+/* Form heading */
+
+.login-form-heading h2 {
+    font-size: 52px;
+    font-weight: 600;
+    line-height: 1.1;
+    letter-spacing: -2px;
+}
+
+.login-form-heading p {
+    font-size: 18px;
+    color: #52635C;
+    margin-top: 16px;
+}
+
+
+/* Form container */
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 36px;
+}
+
+
+/* Labels */
+
+.login-form label {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+
+/* Input fields */
+
+.login-form input {
+    width: 100%;
+    padding: 16px;
+    border: 1px solid #C9CEC5;
+    border-radius: 12px;
+    background-color: transparent;
+    font-family: "General Sans", sans-serif;
+    font-size: 16px;
+    color: var(--primary);
+}
+
+.login-form input::placeholder {
+    color: #89928C;
+}
+
+.login-form input:focus {
+    outline: none;
+    border-color: var(--primary);
+}
+
+
+/* Login button */
+
+.login-form button {
+    background-color: var(--accent);
+    color: var(--primary);
+    font-family: "General Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    border: none;
+    border-radius: 50px;
+    padding: 16px 28px;
+    margin-top: 16px;
+    cursor: pointer;
+}
+
+.login-form button:hover {
+    background-color: #C5DF2D;
+}
+
+
+/* Sign up link */
+
+.signup-link {
+    text-align: center;
+    font-size: 16px;
+    color: #52635C;
+    margin-top: 24px;
+}
+
+.signup-link a {
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.signup-link a:hover {
+    text-decoration: underline;
+}
+
+/* #endregion */
+
+
+/* #region Mobile Responsiveness */
+
+@media (max-width: 1000px) {
+
+    .login-brand {
+        padding: 30px;
+    }
+
+    .login-content {
+        padding: 30px;
+    }
+
+    .login-header h1 {
+        font-size: 52px;
+        letter-spacing: -2px;
+    }
+
+    .login-form-heading h2 {
+        font-size: 40px;
+    }
+
+}
+
+
+@media (max-width: 768px) {
+
+    .login-container {
+        flex-direction: column;
+    }
+
+    .login-brand {
+        flex: none;
+        min-height: 320px;
+        padding: 25px;
+        gap: 30px;
+    }
+
+    .login-logo {
+        width: 120px;
+    }
+
+    .login-header h1 {
+        font-size: 44px;
+    }
+
+    .login-header p {
+        font-size: 16px;
+    }
+
+    .login-content {
+        padding: 25px;
+    }
+
+    .login-form-heading h2 {
+        font-size: 36px;
+    }
+
+    .login-form-heading p {
+        font-size: 16px;
+    }
+
+}
+
+/* #endregion */

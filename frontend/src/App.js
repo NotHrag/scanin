@@ -1,18 +1,19 @@
 import React from "react";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
-import NavBar from "./components/NavBar";
 import Home from "./pages/Home";
+import Login from "./pages/Login";
+
 
 function App() {
     return (
         <div className="App">
             <BrowserRouter>
 
-                <NavBar />  {/* displays navbar on every page*/} 
-
                 <Routes>
                     <Route path="/" element={<Home />} />  {/* default page is Home */} 
+                    <Route path="/login" element={<Login />} />  {/* login page */} 
+
                 </Routes>
 
             </BrowserRouter>

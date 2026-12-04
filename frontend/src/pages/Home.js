@@ -9,10 +9,12 @@ import ReceiptLongIcon from "@mui/icons-material/ReceiptLong";
 
 import "../styles/Home.css";
 import Footer from "../components/Footer";
+import NavBar from "../components/NavBar";
 
 function Home() {
     return (
         <div className="home"> 
+<NavBar />
 
 {/* hero section */}
             <section className="hero"> {/* Section of hero items */} 
