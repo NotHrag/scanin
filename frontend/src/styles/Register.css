@@ -1,0 +1,245 @@
+
+/* #region Register Section */
+
+.register-container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+/* #endregion */
+
+
+/* #region Left Side - Branding */
+
+.register-brand {
+    flex: 1;
+    background-color: var(--off-white);
+    color: var(--primary);
+    border-radius: 24px;
+    padding: 50px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+
+/* Logo */
+
+.register-logo {
+    width: 145px;
+}
+
+
+/* Heading */
+
+.register-header h1 {
+    font-size: 76px;
+    font-weight: 500;
+    line-height: 1.05;
+    letter-spacing: -3px;
+}
+
+.register-header p {
+    font-size: 20px;
+    line-height: 1.6;
+    color: var(--primary);
+    margin-top: 24px;
+    max-width: 400px;
+}
+
+
+/* Bottom slogan */
+
+.register-slogan {
+    font-size: 16px;
+    color: var(--primary);
+}
+
+/* #endregion */
+
+
+/* #region Right Side - Register Form */
+
+.register-content {
+    flex: 1;
+    background-color: var(--primary);
+    border-radius: 24px;
+    padding: 40px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
+/* Form heading */
+
+.register-form-heading h2 {
+    font-size: 52px;
+    font-weight: 600;
+    line-height: 1.1;
+    letter-spacing: -2px;
+    color:var(--off-white);
+}
+
+.register-form-heading p {
+    font-size: 18px;
+    color: var(--off-white);
+    margin-top: 10px;
+    
+}
+
+
+/* Form container */
+
+.register-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 30px;
+    color: var(--off-white);
+    
+}
+
+
+/* Labels */
+
+.register-form label {
+    font-size: 16px;
+    font-weight: 500;
+    
+}
+
+
+/* Input fields */
+
+.register-form input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--off-white);
+    border-radius: 12px;
+    background-color: transparent;
+    font-family: "General Sans", sans-serif;
+    font-size: 16px;
+    color: var(--off-white);
+}
+
+.register-form input::placeholder {
+    color: var(--off-white);
+}
+
+.register-form input:focus {
+    outline: none;
+    border-color: var(--offwhite);
+}
+
+
+/* Register button */
+
+.register-form button {
+    background-color: var(--accent);
+    color: var(--primary);
+    font-family: "General Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    border: none;
+    border-radius: 50px;
+    padding: 16px 20px;
+    margin-top: 16px;
+    cursor: pointer;
+}
+
+.register-form button:hover {
+    background-color: #C5DF2D;
+}
+
+
+/* login link */
+
+.login-link {
+    text-align: center;
+    font-size: 16px;
+    color: var(--off-white);
+    margin-top: 24px;
+}
+
+.login-link a {
+    color: var(--off-white);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.login-link a:hover {
+    text-decoration: underline;
+}
+
+/* #endregion */
+
+
+/* #region Mobile Responsiveness */
+
+@media (max-width: 1000px) {
+
+    .login-brand {
+        padding: 30px;
+    }
+
+    .login-content {
+        padding: 30px;
+    }
+
+    .login-header h1 {
+        font-size: 52px;
+        letter-spacing: -2px;
+    }
+
+    .login-form-heading h2 {
+        font-size: 40px;
+    }
+
+}
+
+
+@media (max-width: 768px) {
+
+    .login-container {
+        flex-direction: column;
+    }
+
+    .login-brand {
+        flex: none;
+        min-height: 320px;
+        padding: 25px;
+        gap: 30px;
+    }
+
+    .login-logo {
+        width: 120px;
+    }
+
+    .login-header h1 {
+        font-size: 44px;
+    }
+
+    .login-header p {
+        font-size: 16px;
+    }
+
+    .login-content {
+        padding: 25px;
+    }
+
+    .login-form-heading h2 {
+        font-size: 36px;
+    }
+
+    .login-form-heading p {
+        font-size: 16px;
+    }
+
+}
+
+/* #endregion */

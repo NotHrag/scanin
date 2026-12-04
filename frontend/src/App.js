@@ -3,7 +3,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 
 import Home from "./pages/Home";
 import Login from "./pages/Login";
-
+import Register from "./pages/Register";
 
 function App() {
     return (
@@ -12,7 +12,9 @@ function App() {
 
                 <Routes>
                     <Route path="/" element={<Home />} />  {/* default page is Home */} 
-                    <Route path="/login" element={<Login />} />  {/* login page */} 
+                    <Route path="/login" element={<Login />} />  {/* login page */
+                    <Route path="/register" element={<Register />} />
+} 
 
                 </Routes>
 
