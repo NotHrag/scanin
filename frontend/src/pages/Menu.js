@@ -93,19 +93,6 @@ function Menu() {
 
     const totalItems = items.length;
 
-    const totalCategories = 4;
-
-    let totalPrice = 0;
-
-    items.forEach(function (item) {
-        totalPrice = totalPrice + item.price;
-    });
-
-    const averagePrice = totalItems > 0
-        ? totalPrice / totalItems
-        : 0;
-
-
     return (
 
         <div className="menu-container menu-page">
@@ -141,14 +128,14 @@ function Menu() {
                     </div>
 
                     <div className="cards">
-                        <h4>Categories</h4>
-                        <h2>{totalCategories}</h2>
+                        <h4>Active Items</h4>
+                        <h2>x</h2>
                         <CategoryIcon />
                     </div>
 
                     <div className="cards">
-                        <h4>Average Price</h4>
-                        <h2>${averagePrice.toFixed(2)}</h2>
+                        <h4>Inactive Items</h4>
+                        <h2>x</h2>
                         <WalletIcon />
                     </div>
 

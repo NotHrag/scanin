@@ -50,3 +50,13 @@
 .orders-table tbody tr:hover {
     background-color: var(--off-white);
 }
+
+.order-status {
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--background);
+    color: var(--primary);
+    font-family: inherit;
+    cursor: pointer;
+}
