@@ -1,6 +1,7 @@
 import React from "react";
 import Sidebar from "../components/Sidebar";
 import "../styles/Overview.css";
+import { useNavigate } from "react-router-dom";
 
 import WalletIcon from '@mui/icons-material/Wallet';
 import ReceiptLongIcon from "@mui/icons-material/ReceiptLong";
@@ -42,11 +43,11 @@ function Overview() {
                         <LocalDiningIcon />
                     </div>
 
-                    <div className="stat-card">
+                    <a href="/menu" className="stat-card">
                         <h4>Menu Items</h4>
-                        <h2>32</h2>
+                        <h2>10</h2>
                         <LunchDiningIcon />
-                    </div>
+                    </a>
 
                 </div>
 

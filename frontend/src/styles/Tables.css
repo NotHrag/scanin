@@ -1,0 +1,109 @@
+.table-container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+.table-headers {
+    flex: 1;
+    min-width: 0;
+}
+
+.table-header-text {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+.table-header-text button {
+    margin-left: auto;
+    padding: 15px 20px;
+    background-color: var(--primary);
+    color: var(--off-white);
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.table-overview-cards {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.table-stat-card {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 10px;
+    background-color: var(--accent);
+    padding: 20px;
+    border-radius: 24px;
+}
+
+.table-search-bar {
+    margin-top: 20px;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    width: 100%;
+}
+
+.tables-list {
+    margin-top: 20px;
+    background-color: var(--off-white);
+    border-radius: 20px;
+    padding: 15px;
+    overflow-x: auto;
+}
+
+.tables-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.tables-table th {
+    padding: 20px;
+    font-weight: 600;
+    border-bottom: 1px solid var(--background);
+}
+
+.tables-table td {
+    padding: 20px;
+    border-bottom: 1px solid var(--background);
+}
+
+.tables-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.tables-table button {
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+    background-color: var(--primary);
+    color: var(--off-white);
+    cursor: pointer;
+}
+
+.tables-table tbody tr:hover {
+    background-color: var(--background);
+}
+
+.tables-table .delete-button {
+    background-color: red;
+}
+
+@media (max-width: 768px) {
+    .table-container {
+        flex-direction: column;
+    }
+
+    .table-overview-cards {
+        flex-direction: column;
+    }
+}

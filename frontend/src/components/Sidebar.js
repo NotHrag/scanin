@@ -32,19 +32,14 @@ function Sidebar() {
                     Menu
                 </a>
 
-                <a href="/overview/orders">
+                <a href="/orders">
                     <ReceiptLongIcon />
                     Orders
                 </a>
 
-                <a href="/overview/tables">
+                <a href="/tables">
                     <QrCodeScannerIcon />
                     Tables & QR
-                </a>
-
-                <a href="/overview/settings">
-                    <SettingsIcon />
-                    Settings
                 </a>
 
             </div>
