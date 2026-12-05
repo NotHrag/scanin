@@ -1,0 +1,118 @@
+.header-text {
+    margin-bottom: 30px;
+    padding: 15px;
+}
+
+.menu-headers {
+    flex: 1;
+    min-width: 0;
+}
+
+.menu-container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+.overview-cards {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.cards {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 10px;
+    background-color: var(--accent);
+    padding: 20px;
+    border-radius: 24px;
+}
+
+.search-bar {
+    margin-top: 20px;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    width: 100%;
+}
+
+.categories {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.categories button {
+    flex: 1;
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+    background-color: var(--off-white);
+    cursor: pointer;
+}
+
+.categories button:hover {
+    background-color: var(--primary);
+    color: var(--off-white);
+}
+
+.menu-item {
+    border-radius: 12px;
+}
+
+.item-info {
+    flex: 1;
+}
+
+.menu-item-price {
+    display: flex;
+    flex-direction: column;
+    width: 120px;
+    flex-shrink: 0;
+    gap: 5px;
+}
+
+.menu-item img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.menu-item {
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+    padding: 5px;
+    border-bottom: 1px solid var(--off-white);
+    background-color: var(--off-white);
+    margin-top: 20px;
+}
+
+
+.menu-item button {
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: none;
+    background-color: var(--primary);
+    color: var(--off-white);
+    cursor: pointer;
+}
+
+.menu-item-buttons {
+    padding: 10px;
+    display: flex;
+    gap: 10px;
+    margin-left: auto;
+}
+
+.menu-item-buttons button:hover {
+    background-color: var(--accent);
+    color: var(--off-white);
+}

@@ -27,7 +27,7 @@ function Sidebar() {
                     Overview
                 </a>
 
-                <a href="/overview/menu">
+                <a href="/menu">
                     <RestaurantMenuIcon />
                     Menu
                 </a>
