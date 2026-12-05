@@ -1,3 +1,5 @@
+/* #region Layout */
+
 .table-container {
     display: flex;
     gap: 20px;
@@ -14,6 +16,7 @@
     display: flex;
     flex-direction: row;
     align-items: center;
+    gap: 15px;
     margin-bottom: 50px;
 }
 
@@ -25,7 +28,13 @@
     border: none;
     border-radius: 12px;
     cursor: pointer;
+    flex-shrink: 0;
 }
+
+/* #endregion */
+
+
+/* #region Statistics */
 
 .table-overview-cards {
     display: flex;
@@ -43,6 +52,11 @@
     border-radius: 24px;
 }
 
+/* #endregion */
+
+
+/* #region Search */
+
 .table-search-bar {
     margin-top: 20px;
     padding: 10px;
@@ -50,6 +64,11 @@
     border: none;
     width: 100%;
 }
+
+/* #endregion */
+
+
+/* #region Tables List */
 
 .tables-list {
     margin-top: 20px;
@@ -66,44 +85,162 @@
     white-space: nowrap;
 }
 
-.tables-table th {
-    padding: 20px;
-    font-weight: 600;
-    border-bottom: 1px solid var(--background);
-}
-
+.tables-table th,
 .tables-table td {
     padding: 20px;
     border-bottom: 1px solid var(--background);
 }
 
-.tables-table tbody tr:last-child td {
+.tables-table tr:last-child td {
     border-bottom: none;
-}
-
-.tables-table button {
-    padding: 10px 20px;
-    border-radius: 8px;
-    border: none;
-    background-color: var(--primary);
-    color: var(--off-white);
-    cursor: pointer;
 }
 
 .tables-table tbody tr:hover {
     background-color: var(--background);
 }
 
-.tables-table .delete-button {
-    background-color: red;
+.tables-table button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--primary);
+    color: var(--off-white);
+    cursor: pointer;
 }
 
+.tables-table .delete-button {
+    background-color: #C0392B;
+    color: white;
+}
+
+.tables-table .delete-button:hover {
+    background-color: #A93226;
+}
+
+.table-status {
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--background);
+    color: var(--primary);
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.no-tables {
+    text-align: center;
+    padding: 20px;
+    opacity: 0.6;
+}
+
+/* #endregion */
+
+
+/* #region QR Popup */
+
+.qr-popup-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+}
+
+.qr-popup {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    background-color: var(--off-white);
+    padding: 30px;
+    border-radius: 24px;
+    width: 400px;
+    max-width: 90%;
+    max-height: 90vh;
+    overflow-y: auto;
+    text-align: center;
+}
+
+.qr-image {
+    background-color: white;
+    padding: 15px;
+    border-radius: 16px;
+    max-width: 100%;
+}
+
+.qr-image canvas {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.qr-url {
+    font-size: 13px;
+    overflow-wrap: anywhere;
+    width: 100%;
+    opacity: 0.7;
+}
+
+.qr-popup-buttons {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.qr-popup-buttons button {
+    flex: 1;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    font-family: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.qr-close-button {
+    background-color: var(--background);
+    color: var(--primary);
+}
+
+.qr-download-button {
+    background-color: var(--accent);
+    color: var(--primary);
+}
+
+.qr-download-button:hover {
+    background-color: var(--primary);
+    color: var(--off-white);
+}
+
+/* #endregion */
+
+
+/* #region Responsive */
+
 @media (max-width: 768px) {
+
     .table-container {
         flex-direction: column;
     }
 
+    .table-header-text {
+        flex-wrap: wrap;
+        margin-bottom: 25px;
+    }
+
     .table-overview-cards {
-        flex-direction: column;
+        flex-wrap: wrap;
+    }
+
+    .qr-popup {
+        padding: 20px;
     }
 }
+
+/* #endregion */
