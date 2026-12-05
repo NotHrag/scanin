@@ -1,0 +1,39 @@
+.overview-container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+.overview-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.overview-cards {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.headers{
+    margin-bottom: 30px;
+    padding:15px;
+}
+
+
+.stat-card {
+    flex: 1;
+    background-color: var(--accent);
+    border-radius: 24px;
+    padding: 25px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+}
+
+.stat-card:hover {
+    background-color: #C5DF2D;
+}

@@ -146,6 +146,9 @@ function Home() {
                         Register your restaurant and
                         set up your profile.
                     </p>
+                    <p className="register-link">
+                    <a href="/Register">Sign up now!</a>
+                </p>
                 </div>
 
             </div>

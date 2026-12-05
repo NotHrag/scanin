@@ -1,17 +1,28 @@
 import React from "react";
 import logo from "../assets/logos/logo-lime.svg";
 import "../styles/Login.css";
+import { useNavigate } from "react-router-dom";
 
 function Login() {
+
+    const navigate = useNavigate();
+
+    function handleLogin(e) {
+        e.preventDefault();
+        navigate("/Overview");  // Redirect to Overview page after login    
+    }
+
+
     return (
         <div className="login-container">
 
             {/* Left side - Branding */}
 
             <div className="login-brand">
-
+                <a href="/">  {/*sends back to home*/} 
                 <img src={logo} alt="ScanIt" className="login-logo" />
-
+                </a>
+                
                 <div className="login-header">
                     <h1>
                         Better service
@@ -40,15 +51,15 @@ function Login() {
                     <p>Log in to manage your restaurant.</p>
                 </div>
 
-                <form className="login-form">
+                <form className="login-form" onSubmit={handleLogin}>
 
-                    <label>Email address</label>
-                    <input type="email" placeholder="Enter your email" />
+    <label>Email address</label>
+    <input type="email" placeholder="Enter your email" />
 
-                    <label>Password</label>
-                    <input type="password" placeholder="Enter your password" />
+    <label>Password</label>
+    <input type="password" placeholder="Enter your password" />
 
-                    <button type="submit">Log in →</button>
+    <button type="submit">Log in →</button>
 
                 </form>
 

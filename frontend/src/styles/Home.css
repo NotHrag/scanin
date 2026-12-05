@@ -306,6 +306,11 @@
     line-height: 1.5;
 }
 
+.works-text a {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 500;
+}
 /* #endregion */
 
 

@@ -1,16 +1,29 @@
 import React from "react";
 import logo from "../assets/logos/logo-dark.svg";
 import "../styles/Register.css";
+import { useNavigate } from "react-router-dom";
 
 function Register() {
+
+        const navigate = useNavigate();
+
+        function handleLogin(e) {
+        e.preventDefault();
+        navigate("/Login");  // Redirect to Login page after registering    
+    }
+
+
     return (
+
         <div className="register-container">
 
             {/* Left side - Branding */}
 
             <div className="register-brand">
 
+                <a href="/">  {/*sends back to home*/} 
                 <img src={logo} alt="ScanIt" className="register-logo" />
+                </a>
 
                 <div className="register-header">
                     <h1>
@@ -39,7 +52,7 @@ function Register() {
                     <p>Get started with your free account.</p>
                 </div>
 
-                <form className="register-form">
+                <form className="register-form" onSubmit={handleLogin}>
                     <label>Enter Full Name</label>
                     <input type="text" placeholder="Enter your full name" />
 
