@@ -181,62 +181,44 @@
 
 /* #region Mobile Responsiveness */
 
-@media (max-width: 1000px) {
-
-    .login-brand {
-        padding: 30px;
-    }
-
-    .login-content {
-        padding: 30px;
-    }
-
-    .login-header h1 {
-        font-size: 52px;
-        letter-spacing: -2px;
-    }
-
-    .login-form-heading h2 {
-        font-size: 40px;
-    }
-
-}
-
-
 @media (max-width: 768px) {
 
-    .login-container {
+    .register-container {
         flex-direction: column;
     }
 
-    .login-brand {
+    .register-brand {
+        order: 2;
         flex: none;
         min-height: 320px;
         padding: 25px;
         gap: 30px;
     }
 
-    .login-logo {
+    .register-logo {
         width: 120px;
     }
 
-    .login-header h1 {
+    .register-header h1 {
         font-size: 44px;
     }
 
-    .login-header p {
+    .register-header p {
         font-size: 16px;
     }
 
-    .login-content {
+    .register-content {
+        order: 1;
+        flex: none;
         padding: 25px;
+        justify-content: flex-start;
     }
 
-    .login-form-heading h2 {
+    .register-form-heading h2 {
         font-size: 36px;
     }
 
-    .login-form-heading p {
+    .register-form-heading p {
         font-size: 16px;
     }
 

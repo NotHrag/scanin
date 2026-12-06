@@ -101,33 +101,46 @@
 
 @media (max-width: 768px) {
 
-    .dashboard-container {
-        flex-direction: column;
-    }
-
-    .sidebar {
+    .sidebar-container {
         width: 100%;
         padding: 20px;
+        height: auto;
     }
 
     .sidebar-logo {
         width: 120px;
-        margin-bottom: 25px;
+        margin-bottom: 20px;
     }
 
     .sidebar-links {
         flex-direction: row;
-        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 5px;
     }
 
     .sidebar-links span {
-        width: 100%;
+        display: none;
+    }
+
+    .sidebar-links a {
+        flex: 1;
+        flex-direction: column;
+        text-align: center;
+        font-size: 11px;
+        gap: 8px;
+        padding: 10px 5px;
     }
 
     .sidebar-logout {
-        margin-top: 20px;
+        margin-top: 15px;
+        padding-top: 10px;
+    }
+
+    .sidebar-logout a {
+        justify-content: center;
+        padding: 10px;
+        font-size: 13px;
     }
 
 }
-
 /* #endregion */

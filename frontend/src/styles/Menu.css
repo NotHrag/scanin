@@ -256,6 +256,7 @@
 
     .menu-page {
         flex-direction: column;
+        padding: 15px;
     }
 
     .menu-page .header-text {
@@ -267,18 +268,52 @@
         flex-wrap: wrap;
     }
 
+    .menu-page .cards {
+        padding: 15px;
+    }
+
     .menu-page .categories {
         flex-wrap: wrap;
     }
 
     .menu-item {
         flex-wrap: wrap;
+        padding: 15px;
         gap: 10px;
+    }
+
+    .menu-item img {
+        width: 80px;
+        height: 80px;
+    }
+
+    .item-info {
+        flex: 1;
+        min-width: 50%;
+    }
+
+    .item-info h3 {
+        font-size: 18px;
+    }
+
+    .item-info p {
+        font-size: 14px;
+    }
+
+    .menu-item-price {
+        width: auto;
+        flex: 1;
+    }
+
+    .menu-item-buttons {
+        padding: 0;
+        margin-left: auto;
     }
 
     .menu-popup {
         padding: 20px;
     }
+
 }
 
 /* #endregion */

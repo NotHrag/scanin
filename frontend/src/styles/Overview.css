@@ -39,3 +39,27 @@
 .stat-card:hover {
     background-color: #C5DF2D;
 }
+
+@media (max-width: 768px) {
+
+    .overview-container {
+        flex-direction: column;
+    }
+
+    .overview-content {
+        width: 100%;
+    }
+
+    .overview-container .overview-cards {
+        flex-direction: column;
+    }
+
+    .stat-card {
+        padding: 20px;
+    }
+
+    .headers {
+        padding: 0;
+    }
+
+}

@@ -184,6 +184,7 @@
 
     .login-content {
         padding: 30px;
+
     }
 
     .login-header h1 {
@@ -205,6 +206,7 @@
     }
 
     .login-brand {
+         order: 2;
         flex: none;
         min-height: 320px;
         padding: 25px;
@@ -224,6 +226,7 @@
     }
 
     .login-content {
+         order: 1;
         padding: 25px;
     }
 
