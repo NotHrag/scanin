@@ -3,8 +3,6 @@ import TablesData from "../data/TablesData";
 import Sidebar from "../components/Sidebar";
 import "../styles/Tables.css";
 
-import { QRCodeCanvas } from "qrcode.react";
-
 import TableRestaurantIcon from "@mui/icons-material/TableRestaurant";
 import CheckCircleIcon from "@mui/icons-material/CheckCircle";
 import PeopleIcon from "@mui/icons-material/People";
@@ -15,12 +13,7 @@ function Tables() {
     const [search, setSearch] = useState("");
     const [selectedTable, setSelectedTable] = useState(null);
 
-    const [nextId, setNextId] = useState(
-        Math.max(0, ...TablesData.map(function (table) {
-            return table.id;
-        })) + 1
-    );
-
+const [nextId, setNextId] = useState(TablesData.length + 1); //to increment table IDs
 
     // SEARCH
 
@@ -67,9 +60,7 @@ function Tables() {
                 return {
                     ...table,
                     status: newStatus,
-                    currentOrder: newStatus === "Available"
-                        ? null
-                        : table.currentOrder
+                    currentOrder: newStatus === "Available" ? null: table.currentOrder
                 };
             }
 
@@ -79,15 +70,11 @@ function Tables() {
         setTables(updatedTables);
     }
 
-
     // FILTER TABLES
 
     const filteredTables = tables.filter(function (table) {
-
-        return String(table.id).includes(search);
-
+        return String(table.id).includes(search); //include doenst work on strings so we convert id to string
     });
-
 
     // STATISTICS
 
@@ -103,13 +90,9 @@ function Tables() {
 
 
     // QR CODE URL
-
-    function getTableURL(id) {
-
-        return `${window.location.origin}/restaurant/roadster/${id}`;
-
-    }
-
+function getTableURL(id) {
+    return "http://localhost:3000/restaurant/roadster/" + id; //link of restaurant + id which we increment
+}
 
     // QR POPUP
 
@@ -119,23 +102,6 @@ function Tables() {
 
     function closeQR() {
         setSelectedTable(null);
-    }
-
-
-    // DOWNLOAD QR CODE
-
-    function downloadQR() {
-
-        const canvas = document.getElementById("table-qr-code");
-
-        const image = canvas.toDataURL("image/png");
-
-        const link = document.createElement("a");
-
-        link.href = image;
-        link.download = `table-${selectedTable}-qr.png`;
-
-        link.click();
     }
 
 
@@ -224,11 +190,8 @@ function Tables() {
                                 return (
 
                                     <tr key={table.id}>
-
                                         <td>#{table.id}</td>
-
                                         <td>
-
                                             <select
                                                 className="table-status"
                                                 value={table.status}
@@ -260,7 +223,6 @@ function Tables() {
                                             </button>
 
                                         </td>
-
                                         <td>
 
                                             <button
@@ -297,25 +259,12 @@ function Tables() {
             {/* QR CODE POPUP */}
 
             {selectedTable !== null && (
-
-                <div className="qr-popup-overlay">
-
-                    <div className="qr-popup">
+                <div className="qr-popup-overlay"> {/* dark background */}
+                    <div className="qr-popup"> {/* actual popup */}
 
                         <h2>Table #{selectedTable}</h2>
+                        <p>Copy and convert URL to QR Code</p>
 
-                        <p>Scan this QR code to access the menu.</p>
-
-                        <div className="qr-image">
-
-                            <QRCodeCanvas
-                                id="table-qr-code"
-                                value={getTableURL(selectedTable)}
-                                size={256}
-                                marginSize={4}
-                            />
-
-                        </div>
 
                         <p className="qr-url">
                             {getTableURL(selectedTable)}
@@ -330,12 +279,6 @@ function Tables() {
                                 Close
                             </button>
 
-                            <button
-                                className="qr-download-button"
-                                onClick={downloadQR}
-                            >
-                                Download QR
-                            </button>
 
                         </div>
 

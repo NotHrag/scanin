@@ -1,11 +1,15 @@
 import React, { useState } from "react";
-import menuItems from "../data/menuItems";
 import Sidebar from "../components/Sidebar";
 import "../styles/Menu.css";
 
 import WalletIcon from "@mui/icons-material/Wallet";
 import RestaurantMenuIcon from "@mui/icons-material/RestaurantMenu";
 import CategoryIcon from "@mui/icons-material/Category";
+
+//for stats
+import menuItems from "../data/menuItems";
+import OrdersData from "../data/OrdersData";
+import TablesData from "../data/TablesData";
 
 function Menu() {
 
@@ -45,7 +49,7 @@ function Menu() {
     }
 
 
-    // ADD ITEM
+    //ADD ITEM
 
     function handleAddItem(e) {
 
@@ -59,7 +63,7 @@ function Menu() {
             description: formData.get("description"),
             category: formData.get("category"),
             price: Number(formData.get("price")),
-            image: URL.createObjectURL(formData.get("image"))
+            image:"" //update in phase2
         };
 
         if (newItem.name === "") {

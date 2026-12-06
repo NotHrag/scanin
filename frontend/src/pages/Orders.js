@@ -9,9 +9,12 @@ import CheckCircleIcon from "@mui/icons-material/CheckCircle";
 
 function Orders() {
 
+    //usestates
     const [category, setCategory] = useState("All Orders");
     const [orders, setOrders] = useState(Ordersdata);
     const [search, setSearch] = useState("");
+
+    //STATS
 
 
     // SEARCH
@@ -68,7 +71,7 @@ function Orders() {
     });
 
 
-    // STATISTICS
+    //STATS
 
     const totalOrders = orders.length;
 

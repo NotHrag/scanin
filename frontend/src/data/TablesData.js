@@ -1,8 +1,8 @@
 const tables = [
     {
         id: 1,
-        status: "Available",
-        currentOrder: null
+        status: "Occupied",
+        currentOrder: 204
     },
     {
         id: 2,
@@ -21,8 +21,8 @@ const tables = [
     },
     {
         id: 5,
-        status: "Available",
-        currentOrder: null
+        status: "Occupied",
+        currentOrder: 209
     },
     {
         id: 6,
