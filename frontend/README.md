@@ -1,70 +1,96 @@
-# Getting Started with Create React App
+# Project Description
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+ScanIt is a restaurant ordering and management system designed
+to simplify the dining experience. Customers can access a
+restaurant's menu through a table-specific link, add items to
+their cart and submit their orders.
 
-## Available Scripts
+Restaurant owners can manage menu items, orders and tables
+through a dashboard.
 
-In the project directory, you can run:
+# Features
+Overview with restaurant statistics.
+Menu item management.
+Add and delete menu items.
+Search and filter menu items by category.
+Order management and status updates.
+Search and filter orders.
+Add and delete restaurant tables.
+Manage table availability.
+Generate table-specific menu links for QR codes.
 
-### `npm start`
+Access the restaurant menu through table-specific URLs.
+Browse menu items and prices.
+Filter menu items by category.
+Add items to the shopping cart.
+Increase and decrease item quantities.
+Remove items from the cart.
+Automatic cart total calculation.
+Order submission and confirmation interface.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+# Restaurant Dashboard
+Overview statistics
+Menu management
+Order management
+Table management
+Table-specific menu links
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+# Customer Interface
+Browse restaurant menu
+Filter items by category
+Add items to cart
+Modify item quantities
+Submit orders (simulated)
 
-### `npm test`
+# Technologies Used
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+ReactJS
+JavaScript
+HTML
+CSS
+React Router
+Material UI Icons from mui: https://mui.com/material-ui/material-icons/
+Git and GitHub for commits and host
 
-### `npm run build`
+# Setup Instructions
+Clone the repository.
+Open the project in VS Code.
+Open the terminal and run:
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```bash
+cd frontend
+npm install
+npm start
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+4. Open http://localhost:3000 in your browser.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Screenshots
 
-### `npm run eject`
+### Landing Page
+![Landing Page](screenshots/home.png)
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### Dashboard
+![Dashboard](screenshots/overview.png)
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### Menu Management
+![Menu Management](screenshots/menu.png)
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### Orders Management
+![Orders Management](screenshots/orders.png)
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### Tables Management
+![Tables Management](screenshots/tables.png)
 
-## Learn More
+### Customer Menu
+![Customer Menu](screenshots/customer-menu.png)
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### Customer Cart
+![Customer Cart](screenshots/customer-cart.png)
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## Project Status
 
-### Code Splitting
+Phase 1 - Frontend development.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Authentication, database integration and live order processing
+will be implemented in Phase 2.
