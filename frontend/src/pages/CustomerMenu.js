@@ -1,19 +1,17 @@
 import React, { useState } from "react";
-import { useParams, Link } from "react-router-dom";
+import { Link } from "react-router-dom";
 import menuItems from "../data/menuItems";
 import "../styles/CustomerMenu.css";
 
 import ShoppingBagIcon from "@mui/icons-material/ShoppingBag";
 import AddIcon from "@mui/icons-material/Add";
 
-function CustomerMenu({ cart, setCart }) {
+function CustomerMenu({ restaurantId, tableId, cart, setCart }) { //get data from app.js
 
-    const { restaurantId, tableId } = useParams();
-
-    const [category, setCategory] = useState("All items");
+    const [category, setCategory] = useState("All items"); //so we know what category we're on
 
 
-    // FILTER MENU ITEMS
+    // FILTER MENU ITEMS DEPENDING ON CAT CHOSEN
 
     const filteredItems = menuItems.filter(function (item) {
 
@@ -27,33 +25,27 @@ function CustomerMenu({ cart, setCart }) {
 
     function handleAdd(item) {
 
-        const existingItem = cart.find(function (product) {
-            return product.id === item.id;
+    const existingItem = cart.filter(function (product) {
+        return product.id === item.id;
+    });
+
+    if (existingItem.length>0) { //since filter() returns array, if the array exists then it shouldnt be 0. so it means theres an item
+
+        const updatedCart = cart.map(function (product) {
+
+            if (product.id === item.id) {
+                return { ...product, quantity: product.quantity + 1 };
+            }
+
+            return product;
         });
 
-        if (existingItem) {
+        setCart(updatedCart);
 
-            const updatedCart = cart.map(function (product) {
-
-                if (product.id === item.id) {
-                    return {
-                        ...product,
-                        quantity: product.quantity + 1
-                    };
-                }
-
-                return product;
-            });
-
-            setCart(updatedCart);
-
-        } else {
-
-            setCart([...cart, { ...item, quantity: 1 }]);
-
-        }
+    } else {
+        setCart([...cart, { ...item, quantity: 1 }]);
     }
-
+}
 
     // TOTAL QUANTITY AND PRICE
 
@@ -61,8 +53,10 @@ function CustomerMenu({ cart, setCart }) {
     let totalPrice = 0;
 
     cart.forEach(function (item) {
-        totalQuantity += item.quantity;
-        totalPrice += item.price * item.quantity;
+
+        totalQuantity = totalQuantity + item.quantity;
+        totalPrice = totalPrice + item.price * item.quantity;
+
     });
 
 
@@ -92,22 +86,45 @@ function CustomerMenu({ cart, setCart }) {
 
                 <div className="customer-categories">
 
-                    {["All items", "Burgers", "Starters", "Salads", "Drinks"].map(function (name) {
+                    <button
+                        className={category === "All items" ? "active" : ""}
+                        onClick={function () {
+                            setCategory("All items");
+                        }}>
+                        All items
+                    </button>
 
-                        return (
+                    <button
+                        className={category === "Burgers" ? "active" : ""}
+                        onClick={function () {
+                            setCategory("Burgers");
+                        }}>
+                        Burgers
+                    </button>
 
-                            <button
-                                key={name}
-                                className={category === name ? "active" : ""}
-                                onClick={function () {
-                                    setCategory(name);
-                                }}
-                            >
-                                {name}
-                            </button>
+                    <button
+                        className={category === "Starters" ? "active" : ""}
+                        onClick={function () {
+                            setCategory("Starters");
+                        }}>
+                        Starters
+                    </button>
 
-                        );
-                    })}
+                    <button
+                        className={category === "Salads" ? "active" : ""}
+                        onClick={function () {
+                            setCategory("Salads");
+                        }}>
+                        Salads
+                    </button>
+
+                    <button
+                        className={category === "Drinks" ? "active" : ""}
+                        onClick={function () {
+                            setCategory("Drinks");
+                        }}>
+                        Drinks
+                    </button>
 
                 </div>
 
@@ -122,10 +139,9 @@ function CustomerMenu({ cart, setCart }) {
 
                             <div className="customer-menu-item" key={item.id}>
 
-                                <img
-                                    src={item.image}
-                                    alt={item.name}
-                                />
+                                {item.image && (
+                                    <img src={item.image} alt={item.name} />
+                                )}
 
                                 <div className="customer-item-info">
 
@@ -136,11 +152,9 @@ function CustomerMenu({ cart, setCart }) {
 
                                         <h4>${item.price.toFixed(2)}</h4>
 
-                                        <button
-                                            onClick={function () {
-                                                handleAdd(item);
-                                            }}
-                                        >
+                                        <button onClick={function () {
+                                            handleAdd(item);
+                                        }}>
                                             <AddIcon />
                                             Add
                                         </button>
@@ -156,10 +170,6 @@ function CustomerMenu({ cart, setCart }) {
 
                 </div>
 
-                {filteredItems.length === 0 && (
-                    <p>No items in this category.</p>
-                )}
-
             </div>
 
 
@@ -168,7 +178,7 @@ function CustomerMenu({ cart, setCart }) {
             <div className="customer-cart-footer">
 
                 <Link
-                    to={`/restaurant/${restaurantId}/${tableId}/cart`}
+                    to={"/restaurant/" + restaurantId + "/" + tableId + "/cart"}
                     className="customer-view-cart"
                 >
 
@@ -176,7 +186,7 @@ function CustomerMenu({ cart, setCart }) {
 
                     <span>View cart ({totalQuantity})</span>
 
-                    <strong>${totalPrice.toFixed(2)}</strong>
+                    <h4>${totalPrice.toFixed(2)}</h4>
 
                 </Link>
 

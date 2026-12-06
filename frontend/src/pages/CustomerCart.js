@@ -1,13 +1,11 @@
 import React, { useState } from "react";
-import { useParams, Link } from "react-router-dom";
+import { Link } from "react-router-dom";
 import "../styles/CustomerCart.css";
 
 import ArrowBackIcon from "@mui/icons-material/ArrowBack";
 import CheckCircleIcon from "@mui/icons-material/CheckCircle";
 
-function CustomerCart({ cart, setCart }) {
-
-    const { restaurantId, tableId } = useParams();
+function CustomerCart({ restaurantId, tableId, cart, setCart }) { //get data from app.js
 
     const [submitted, setSubmitted] = useState(false);
 
@@ -53,7 +51,7 @@ function CustomerCart({ cart, setCart }) {
     let totalPrice = 0;
 
     cart.forEach(function (item) {
-        totalPrice += item.price * item.quantity;
+        totalPrice = totalPrice + item.price * item.quantity;
     });
 
 
@@ -74,8 +72,6 @@ function CustomerCart({ cart, setCart }) {
 
         <div className="customer-cart-page">
 
-            {/* HEADER */}
-
             <div className="customer-cart-header">
 
                 <h1>Your cart.</h1>
@@ -87,7 +83,7 @@ function CustomerCart({ cart, setCart }) {
             <div className="customer-cart-content">
 
                 <Link
-                    to={`/restaurant/${restaurantId}/${tableId}`}
+                    to={"/restaurant/" + restaurantId + "/" + tableId}
                     className="customer-back-link"
                 >
                     <ArrowBackIcon />
@@ -95,7 +91,7 @@ function CustomerCart({ cart, setCart }) {
                 </Link>
 
 
-                {submitted ? (
+                {submitted ? ( //if
 
                     <div className="customer-order-success">
 
@@ -105,17 +101,15 @@ function CustomerCart({ cart, setCart }) {
 
                         <p>Your order has been placed.</p>
 
-                        <Link to={`/restaurant/${restaurantId}/${tableId}`}>
+                        <Link to={"/restaurant/" + restaurantId + "/" + tableId}>
                             Back to menu
                         </Link>
 
                     </div>
 
-                ) : (
+                ) : ( //else
 
-                    <>
-
-                        {/* CART ITEMS */}
+                    <div>
 
                         <div className="customer-cart-items">
 
@@ -125,10 +119,9 @@ function CustomerCart({ cart, setCart }) {
 
                                     <div className="customer-cart-item" key={item.id}>
 
-                                        <img
-                                            src={item.image}
-                                            alt={item.name}
-                                        />
+                                        {item.image && (
+                                            <img src={item.image} alt={item.name} />
+                                        )}
 
                                         <div className="customer-cart-item-info">
 
@@ -182,8 +175,6 @@ function CustomerCart({ cart, setCart }) {
                         )}
 
 
-                        {/* TOTAL */}
-
                         <div className="customer-cart-total">
 
                             <h2>Total</h2>
@@ -191,8 +182,6 @@ function CustomerCart({ cart, setCart }) {
 
                         </div>
 
-
-                        {/* SUBMIT BUTTON */}
 
                         <button
                             className="customer-submit-button"
@@ -202,10 +191,10 @@ function CustomerCart({ cart, setCart }) {
                             Submit order
                         </button>
 
-                    </>
+                    </div>
 
                 )}
-
+        
             </div>
 
         </div>
