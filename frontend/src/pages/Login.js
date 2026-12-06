@@ -1,7 +1,7 @@
 import React from "react";
 import logo from "../assets/logos/logo-lime.svg";
 import "../styles/Login.css";
-import { useNavigate } from "react-router-dom";
+import { useNavigate, Link } from "react-router-dom";
 
 function Login() {
 
@@ -9,9 +9,8 @@ function Login() {
 
     function handleLogin(e) {
         e.preventDefault();
-        navigate("/Overview");  // Redirect to Overview page after login    
+        navigate("/overview");
     }
-
 
     return (
         <div className="login-container">
@@ -19,10 +18,11 @@ function Login() {
             {/* Left side - Branding */}
 
             <div className="login-brand">
-                <a href="/">  {/*sends back to home*/} 
-                <img src={logo} alt="ScanIt" className="login-logo" />
-                </a>
-                
+
+                <Link to="/">
+                    <img src={logo} alt="ScanIt" className="login-logo" />
+                </Link>
+
                 <div className="login-header">
                     <h1>
                         Better service
@@ -53,18 +53,18 @@ function Login() {
 
                 <form className="login-form" onSubmit={handleLogin}>
 
-    <label>Email address</label>
-    <input type="email" placeholder="Enter your email" />
+                    <label>Email address</label>
+                   <input type="email" placeholder="Enter your email" />
 
-    <label>Password</label>
-    <input type="password" placeholder="Enter your password" />
+                    <label>Password</label>
+                    <input type="password" placeholder="Enter your password"/>
 
-    <button type="submit">Log in →</button>
+                    <button type="submit">Log in →</button>
 
                 </form>
 
                 <p className="signup-link">
-                    Don't have an account? <a href="/register">Sign up</a>
+                    Don't have an account? <Link to="/register">Sign up</Link>
                 </p>
 
             </div>

@@ -91,7 +91,7 @@ const [nextId, setNextId] = useState(TablesData.length + 1); //to increment tabl
 
     // QR CODE URL
 function getTableURL(id) {
-    return "http://localhost:3000/restaurant/roadster/" + id; //link of restaurant + id which we increment
+    return "https://nothrag.github.io/scanin/#/restaurant/roadster/" + id; //link of resto + id
 }
 
     // QR POPUP

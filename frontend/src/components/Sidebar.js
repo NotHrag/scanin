@@ -1,11 +1,11 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import logo from "../assets/logos/logo-lime.svg";
 
 import DashboardIcon from "@mui/icons-material/Dashboard";
 import RestaurantMenuIcon from "@mui/icons-material/RestaurantMenu";
 import ReceiptLongIcon from "@mui/icons-material/ReceiptLong";
 import QrCodeScannerIcon from "@mui/icons-material/QrCodeScanner";
-import SettingsIcon from "@mui/icons-material/Settings";
 import LogoutIcon from "@mui/icons-material/Logout";
 
 import "../styles/Sidebar.css";
@@ -22,25 +22,25 @@ function Sidebar() {
 
                 <span>WORKSPACE</span>
 
-                <a href="/overview">
+                <Link to="/overview">
                     <DashboardIcon />
                     Overview
-                </a>
+                </Link>
 
-                <a href="/menu">
+                <Link to="/menu">
                     <RestaurantMenuIcon />
                     Menu
-                </a>
+                </Link>
 
-                <a href="/orders">
+                <Link to="/orders">
                     <ReceiptLongIcon />
                     Orders
-                </a>
+                </Link>
 
-                <a href="/tables">
+                <Link to="/tables">
                     <QrCodeScannerIcon />
                     Tables & QR
-                </a>
+                </Link>
 
             </div>
 
@@ -48,10 +48,10 @@ function Sidebar() {
 
             <div className="sidebar-logout">
 
-                <a href="/">
+                <Link to="/">
                     <LogoutIcon />
                     Log out
-                </a>
+                </Link>
 
             </div>
 

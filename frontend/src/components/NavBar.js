@@ -1,30 +1,53 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import logo from "../assets/logos/logo-dark.svg";
 import "../styles/NavBar.css";
 
 function NavBar() {
+
+    function scrollToSection(id) {
+        document.getElementById(id).scrollIntoView({
+            behavior: "smooth"
+        });
+    }
+
     return (
         <nav className="navbar">
 
             {/* Logo */}
-            
-            <a href="/">  {/*sends back to home*/} 
-                <img src={logo} alt="ScanIn" className="navbar-logo" />
-            </a>
+
+            <Link to="/">
+                <img src={logo} alt="ScanIt" className="navbar-logo" />
+            </Link>
 
             {/* Navigation links */}
-<div className="nav-links">
-    <a href="#features">Features</a>
-    <a href="#how-it-works">How it works</a>
-    <a href="#contact">Contact</a>
-</div>
+
+            <div className="nav-links">
+
+                <a onClick={() => scrollToSection("features")}>
+                    Features
+                </a>
+
+                <a onClick={() => scrollToSection("how-it-works")}>
+                    How it works
+                </a>
+
+                <a onClick={() => scrollToSection("contact")}>
+                    Contact
+                </a>
+
+            </div>
 
             {/* Authentication buttons */}
+
             <div className="nav-buttons">
-                <a href="/login">Log in</a>
-                <a href="/register" className="get-started">
+
+                <Link to="/login">Log in</Link>
+
+                <Link to="/register" className="get-started">
                     Get started
-                </a>
+                </Link>
+
             </div>
 
         </nav>

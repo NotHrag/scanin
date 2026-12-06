@@ -1,6 +1,6 @@
 import React, { useState } from "react";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
-
+//import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { HashRouter, Routes, Route } from "react-router-dom";
 import Home from "./pages/Home";
 import Login from "./pages/Login";
 import Register from "./pages/Register";
@@ -23,7 +23,7 @@ function App() {
 
     return (
 
-        <BrowserRouter>
+        <HashRouter>
 
             <Routes>
 
@@ -42,7 +42,7 @@ function App() {
                 <Route path="/tables" element={<Tables />} />
 
 
-=
+
                 {/*customer MENU routes*/}
 
                 {TablesData.map(function (table) {
@@ -90,7 +90,7 @@ function App() {
 
             </Routes>
 
-        </BrowserRouter>
+        </HashRouter>
 
     );
 }
