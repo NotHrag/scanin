@@ -1,0 +1,26 @@
+{
+  "files": {
+    "main.css": "/scanin/static/css/main.a9dec94b.css",
+    "main.js": "/scanin/static/js/main.79a75b59.js",
+    "static/js/453.d4f5fc09.chunk.js": "/scanin/static/js/453.d4f5fc09.chunk.js",
+    "static/media/table-full-of-food.jpg": "/scanin/static/media/table-full-of-food.bff7aef2578d095a160d.jpg",
+    "static/media/restaurant-indoors.jpg": "/scanin/static/media/restaurant-indoors.e7a5ce8b6301cc3f2885.jpg",
+    "static/media/loadedfries.jpg": "/scanin/static/media/loadedfries.d04e7bce382c14ce688e.jpg",
+    "static/media/GeneralSans-Semibold.otf": "/scanin/static/media/GeneralSans-Semibold.04ff270253cd881ac35e.otf",
+    "static/media/GeneralSans-Medium.otf": "/scanin/static/media/GeneralSans-Medium.9e7904e31d714524f2d9.otf",
+    "static/media/GeneralSans-Regular.otf": "/scanin/static/media/GeneralSans-Regular.8b8c806d335280408bfe.otf",
+    "static/media/GeneralSans-Bold.otf": "/scanin/static/media/GeneralSans-Bold.7d113a8107451af3d10f.otf",
+    "static/media/cheeseburger.jpg": "/scanin/static/media/cheeseburger.3afb39c3a6194e8310bc.jpg",
+    "static/media/logo-light.svg": "/scanin/static/media/logo-light.6c7093e4367137b1b225e4d6df237162.svg",
+    "static/media/logo-lime.svg": "/scanin/static/media/logo-lime.6c7093e4367137b1b225e4d6df237162.svg",
+    "static/media/logo-dark.svg": "/scanin/static/media/logo-dark.737d130673f9b830bce85b9c4154c733.svg",
+    "index.html": "/scanin/index.html",
+    "main.a9dec94b.css.map": "/scanin/static/css/main.a9dec94b.css.map",
+    "main.79a75b59.js.map": "/scanin/static/js/main.79a75b59.js.map",
+    "453.d4f5fc09.chunk.js.map": "/scanin/static/js/453.d4f5fc09.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a9dec94b.css",
+    "static/js/main.79a75b59.js"
+  ]
+}
