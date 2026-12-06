@@ -68,25 +68,25 @@ npm start
 ## Screenshots
 
 ### Landing Page
-![Landing Page](screenshots/home.png)
+![Landing Page](screenshots/LandingPage.png)
 
 ### Dashboard
-![Dashboard](screenshots/overview.png)
+![Dashboard](screenshots/login.png)
 
 ### Menu Management
-![Menu Management](screenshots/menu.png)
+![Menu Management](screenshots/MenuManagement.png)
 
 ### Orders Management
-![Orders Management](screenshots/orders.png)
+![Orders Management](screenshots/OrderManagement.png)
 
 ### Tables Management
-![Tables Management](screenshots/tables.png)
+![Tables Management](screenshots/TableManagement.png)
 
 ### Customer Menu
-![Customer Menu](screenshots/customer-menu.png)
+![Customer Menu](screenshots/CustomerInterface.png)
 
 ### Customer Cart
-![Customer Cart](screenshots/customer-cart.png)
+![Customer Cart](screenshots/CustomerInterfacesCart.png)
 
 ## Project Status
 
